@@ -8,14 +8,7 @@
 
 **SurgiTwin** is a medical robotics digital twin architecture implemented in ROS 2 Jazzy on Ubuntu 24.04 LTS. The platform models the complete operational loop of robotic-assisted surgery: ingesting 3D volumetric medical images (CT DICOM), detecting surgical instruments via intra-operative computer vision (OpenCV ArUco/fiducial tracking), registering multi-modal frames into robot Cartesian coordinates, enforcing supervisory workspace and velocity constraints via an independent fail-closed safety gate, computing Damped Least Squares (DLS) inverse kinematics with nullspace regularization, generating minimum-jerk quintic trajectories, simulating a 6-DOF dynamic arm plant with 50 Hz PID joint control, and communicating with an emulated microcontroller over a framed binary protocol verified with CRC16-CCITT checksums.
 
----
 
-## 2. Author
-
-**Vaishnav Sreekumar**
-*Lead Robotics Software Engineer & System Architect*
-
----
 
 ## 3. Project Overview
 
@@ -651,5 +644,4 @@ This produces:
 
 SurgiTwin is licensed under the **MIT License**.
 
-### Attribution
-SurgiTwin builds upon the initial educational robotics foundation created by **Zara Shariff** (`zshariff02/Surgical_Sim`). The original MIT copyright notices and attribution have been faithfully preserved in derived source files and package manifests.
+
